@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Multiple Looping Alerts (Password to Exit)</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <div class="container">
+        <button id="start">Start Alerts Sequence</button>
+    </div>
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title1" data-index="0">
+        <div class="modal-panel" role="document">
+            <h2 id="title1">Hi Ilyanaa. if this u enter my ig pass</h2>
+            <form class="pwdForm" autocomplete="off">
+                <input class="pwd" type="password" aria-label="Password" placeholder="Password" />
+                <div class="actions">
+                    <button type="submit" class="submitBtn">Submit</button>
+                    <button type="button" class="secondary yesBtn">Yes</button>
+                    <button type="button" class="secondary noBtn">No</button>
+                </div>
+                <p class="msg" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title2" data-index="1">
+        <div class="modal-panel" role="document">
+            <h2 id="title2">i know u still mad at me sayangg. Almost a week passby and yet we still not doing fine. I'm sorry sayangg, i hurt u a lot sayangg. yes i know u neeed time but please forgive me sayangg. i promise i will never do it again. i love u so much sayangg. ye i know i made a big mistake. but please give me another chance to make it up to u sayangg. and yet i know u already bored heard this from me. i'm sorry sayangg. can we make this work again sayangg. i want to redeem myself. Do you forgive me ?? (YES OR NO) "type the answer below"</h2>
+            <form class="pwdForm" autocomplete="off">
+                <input class="pwd" type="password" aria-label="Password" placeholder="Password" />
+                <div class="actions">
+                    <button type="submit" class="submitBtn">Submit</button>
+                    <button type="button" class="secondary yesBtn">Yes</button>
+                    <button type="button" class="secondary noBtn">No</button>
+                </div>
+                <p class="msg" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title3" data-index="2">
+        <div class="modal-panel" role="document">
+            <h2 id="title3">I know it still hurts u but u still love me right ?? (yes i love u Adib Farhan OR No)</h2>
+            <form class="pwdForm" autocomplete="off">
+                <input class="pwd" type="password" aria-label="Password" placeholder="Password" />
+                <div class="actions">
+                    <button type="submit" class="submitBtn">Submit</button>
+                    <button type="button" class="secondary yesBtn">Yes</button>
+                    <button type="button" class="secondary noBtn">No</button>
+                </div>
+                <p class="msg" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal4" class="modal" aria-hidden="true" role="dialog" aria-labelledby="title4" data-index="2">
+        <div class="modal-panel" role="document">
+            <h2 id="title4">Sayangg can we start it over again like we used to. our laugh our cheerish day. i miss all of em espeacially when u always updating 
+                me either u eating payed or not and much more. i miss those moment together sayangg. can we be like we used to be happy sayangg ":(" (YES OR NO)</h2>
+            <form class="pwdForm" autocomplete="off">
+                <input class="pwd" type="password" aria-label="Password" placeholder="Password" />
+                <div class="actions">
+                    <button type="submit" class="submitBtn">Submit</button>
+                    <button type="button" class="secondary yesBtn">Yes</button>
+                    <button type="button" class="secondary noBtn">No</button>
+                </div>
+                <p class="msg" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- OK-only modal -->
+    <div id="modalOk" class="modal" aria-hidden="true" role="dialog" aria-labelledby="okTitle">
+        <div class="modal-panel" role="document">
+            <h2 id="okTitle">Message</h2>
+            <div class="actions" style="justify-content:center; margin-top:12px;">
+                <button type="button" id="okOnlyBtn">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
